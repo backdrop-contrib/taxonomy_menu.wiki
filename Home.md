@@ -1,1 +1,1 @@
-Welcome to the taxonomy_menu wiki!
+Documentation from the Drupal readme.txt file has been moved here. 
